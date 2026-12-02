@@ -1,6 +1,6 @@
 # Leo Lin
 
-I research product security, with a focus on industrial networking. The advisories below cover vulnerabilities I’ve reported.
+These advisories document security vulnerabilities I’ve reported.
 
 ## Selected Vulnerability Disclosures
 
