@@ -1,6 +1,6 @@
 # Leo Lin
 
-I research the security of industrial networking products. Moxa credits me as the reporting researcher in the advisories below.
+I research product security, with a focus on industrial networking. The advisories below cover vulnerabilities I’ve reported.
 
 ## Selected Vulnerability Disclosures
 
